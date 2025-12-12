@@ -1,0 +1,85 @@
+body {
+    margin: 0;
+    font-family: Georgia, serif;
+}
+.pozadí {
+    background-image: url("parecky.jpg");
+    background-size: cover;
+    background-position: center;
+    filter: brightness(1.1);
+    position: fixed;
+    top: 0; left: 0;
+    width: 100vw;
+    height: 100vh;
+    z-index: -1;
+}
+.menu-wrapper {
+    max-width: 450px;
+    margin: 40px auto;
+    background: rgb(221, 186, 146);
+    padding: 20px 35px;
+    b
+    border: 2px solid brown;
+    backdrop-filter: blur(3px);
+}
+.menu-header h1 {
+    text-align: center;
+    font-size: 32px;
+    font-weight: 900;
+    letter-spacing: 2px;
+    color: #123;
+}
+.est {
+    text-align: center;
+    color: #225;
+    font-style: italic;
+    margin-top: -8px;
+    margin-bottom: 10px;
+}
+.section {
+    margin-top: 25px;
+    border-top: 2px solid rgb(21, 11, 11);
+    padding-top: 15px;
+}
+.section-title {
+    text-align: center;
+    font-size: 26px;
+    margin: 0 0 10px 0;
+    font-weight: 800;
+    color: rgb(18, 13, 13);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 6px;
+}
+.obrázek {
+    width: 48px;
+    height: 36px;
+   margin-left: auto;
+   margin-right: auto;
+   display: block;
+
+}
+.věc {
+    display: flex;
+    justify-content: space-between;
+    padding: 6px 0;
+    font-size: 18px;
+}
+.cena {
+    font-weight: bold;
+}
+.dole {
+    border-top: 2px solid brown;
+    margin-top: 25px;
+    padding-top: 15px;
+    text-align: center;
+}
+.dole a {
+    font-style: italic;
+    color: navy;
+}
+
+.dole p {
+    margin-top: 5px;
+}
